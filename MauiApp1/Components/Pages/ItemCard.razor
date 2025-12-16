@@ -1,0 +1,28 @@
+@* ItemCard.razor - Place this in your Components folder *@
+
+<div class="card shadow-sm h-100">
+    <div class="card-body">
+        <h5 class="card-title text-primary">
+            <i class="bi bi-egg-fried"></i> @Name
+        </h5>
+        <p class="card-text mb-2">
+            <strong>Ingredients:</strong><br/>
+            <small class="text-muted">@Ingredients</small>
+        </p>
+        <p class="card-text mb-0">
+            <strong>Price:</strong> 
+            <span class="badge bg-success">${@Price.ToString("F2")}</span>
+        </p>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public string Name { get; set; } = string.Empty;
+
+    [Parameter]
+    public string Ingredients { get; set; } = string.Empty;
+
+    [Parameter]
+    public decimal Price { get; set; }
+}

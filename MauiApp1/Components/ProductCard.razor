@@ -1,0 +1,22 @@
+@* ProductCard.razor *@
+@using MauiApp1.Models
+<div class="card shadow-sm h-100">
+    <img src="@Product.Image" class="card-img-top" alt="@Product.Name" />
+    <div class="card-body">
+        <h5 class="card-title">@Product.Name</h5>
+        <p class="card-text">
+            <strong>Price:</strong> <span class="text-success">$@Product.Price.ToString("F2")</span>
+        </p>
+        <p class="card-text">
+            <i class="bi bi-heart-fill text-danger"></i> @Product.LikesCount Likes
+        </p>
+    </div>
+</div>
+
+@code {
+    [Parameter]
+    public Product Product { get; set; }
+    
+    // If Product class is defined in Products.razor, you'll need to reference it
+    // Or define the Product class here as well or in a shared location
+}

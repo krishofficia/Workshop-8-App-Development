@@ -1,0 +1,25 @@
+@page "/products"
+@layout Components.Layout.ProductLayout
+@using MauiApp1.Models
+
+<h1>Products</h1>
+<div class="row g-4">
+    @foreach (var product in products)
+    {
+        <div class="col-md-4">
+            <ProductCard Product="@product" />
+        </div>
+    }
+</div>
+
+@code {
+    // List of products
+    private List<Product> products = new List<Product>
+    {
+        new Product { Id = 1, Name = "Laptop", Image = "dotnet_bot.svg", Price = 999.99m, LikesCount = 145 },
+        new Product { Id = 2, Name = "Smartphone", Image = "dotnet_bot.svg", Price = 699.99m, LikesCount = 230 },
+        new Product { Id = 3, Name = "Headphones", Image = "dotnet_bot.svg", Price = 149.99m, LikesCount = 89 },
+        new Product { Id = 4, Name = "Tablet", Image = "dotnet_bot.svg", Price = 449.99m, LikesCount = 167 },
+        new Product { Id = 5, Name = "Smart Watch", Image = "dotnet_bot.svg", Price = 299.99m, LikesCount = 203 }
+    };
+}

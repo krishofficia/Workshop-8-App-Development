@@ -1,0 +1,51 @@
+@inherits LayoutComponentBase
+
+<div class="page d-flex">
+
+    <!-- Sidebar -->
+    <NavMenu />
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+
+        <!-- Header -->
+        <header class="store-header bg-primary text-white p-3 text-center">
+            <h2>My Store App</h2>
+        </header>
+
+        <!-- Page Body -->
+        <main class="p-4">
+            @Body
+        </main>
+
+        <!-- Footer -->
+        <footer class="store-footer bg-dark text-white text-center p-3 border-top">
+            © 2025 My Store
+        </footer>
+
+    </div>
+</div>
+
+<style>
+    /* Main content wrapper */
+    .main-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Store header styling */
+    .store-header {
+        flex-shrink: 0;
+    }
+
+    /* Main content fills space */
+    main {
+        flex: 1;
+    }
+
+    /* Footer at bottom */
+    .store-footer {
+        flex-shrink: 0;
+    }
+</style>

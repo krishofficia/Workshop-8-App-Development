@@ -1,0 +1,28 @@
+@page "/calculator"
+
+<div class="container mt-4">
+    <h2>Simple Calculator</h2>
+    
+    <div class="card p-4 shadow">
+        <div class="mb-3">
+            <label class="form-label">First Number</label>
+            <input type="number" class="form-control" @bind="number1" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Second Number</label>
+            <input type="number" class="form-control" @bind="number2" />
+        </div>
+
+        <div class="d-grid gap-2 mb-3">
+            <button class="btn btn-primary" @onclick="Add">Add (+)</button>
+            <button class="btn btn-success" @onclick="Subtract">Subtract (-)</button>
+            <button class="btn btn-warning" @onclick="Multiply">Multiply (×)</button>
+            <button class="btn btn-danger" @onclick="Divide">Divide (÷)</button>
+        </div>
+
+        <div class="alert alert-info">
+            <strong>Result:</strong> @result
+        </div>
+    </div>
+</div>
